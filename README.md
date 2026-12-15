@@ -45,17 +45,19 @@ Rather than relying on neural networks or external AI frameworks, the project im
 
 The model records how often each token follows a given context. The empirical conditional probability of a successor token is obtained by dividing its frequency by the total frequency of all successors of that context
 
-```math
-P(w \mid c) = \frac{\operatorname{count}(c,w)}{\sum_{v}\operatorname{count}(c,v)}
-```
+$$
+P(w \mid c) = \frac{C(c,w)}{\sum_{v} C(c,v)}
+$$
+
+Where $C(c,w)$ represents the number of occurrences of token $w$ following context $c$ in the training corpus
 
 During generation, a successor is sampled from this distribution. The oldest token is then removed from the context, and the newly generated token is appended to it. This process repeats until a sentence-ending token is encountered, the maximum token count is reached, or the context has no recorded successors
 
 Temperature sampling reweights the observed frequencies before normalizing them:
 
-```math
-P_T(w \mid c) = \frac{\operatorname{count}(c,w)^{1/T}}{\sum_{v}\operatorname{count}(c,v)^{1/T}}, \qquad T > 0
-```
+$$
+P_T(w \mid c) = \frac{C(c,w)^{1/T}}{\sum_{v} C(c,v)^{1/T}}, \quad T > 0
+$$
 
 | Temperature | Sampling behavior |
 | --- | --- |
@@ -102,7 +104,7 @@ uc-ngram-language-model/
    python3 --version
    ```
 
-   No third-party packages need to be installed.
+   No third-party packages need to be installed
 
 3. Run the validation and experimentation script from the repository root:
 
