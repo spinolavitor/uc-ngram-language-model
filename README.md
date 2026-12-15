@@ -1,6 +1,6 @@
 # 📝 Probabilistic N-gram Language Model & Text Generator
 
-This repository contains a Python implementation of a statistical language model for natural language processing (NLP) and probabilistic text generation. Built from scratch using only the Python standard library, the project explores how word sequences, conditional probabilities, and weighted random sampling can be used to generate text from a literary corpus.
+This repository contains a Python implementation of a statistical language model for natural language processing (NLP) and probabilistic text generation. Built from scratch using only the Python standard library, the project explores how word sequences, conditional probabilities, and weighted random sampling can be used to generate text from a literary corpus
 
 Developed as part of the Computer Engineering curriculum at the University of Coimbra, for the Introduction to Programming and Problem Solving course
 
