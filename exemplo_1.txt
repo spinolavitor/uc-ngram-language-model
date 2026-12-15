@@ -1,0 +1,6 @@
+Título
+*** START OF THE PROJECT GUTENBERG EBOOK X ***
+linha 1
+linha 2
+*** END OF THE PROJECT GUTENBERG EBOOK X ***
+licença
